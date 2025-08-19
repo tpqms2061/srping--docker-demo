@@ -1,0 +1,21 @@
+# Git 관련
+.git
+.gitignore
+
+# Gradle 관련
+.gradle
+gradle/
+gradlew
+gradlew.bat
+
+# IDE 관련
+.idea
+.vscode
+*.iml
+
+# 기타
+README.md
+src/
+build/classes/
+build/tmp/
+build/test-results/
